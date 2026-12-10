@@ -2128,6 +2128,7 @@ static void of_scan_udev_devices(void)
 	udev_enumerate_add_match_subsystem(enumerate, "spi");
 	udev_enumerate_add_match_subsystem(enumerate, "mtd");
 	udev_enumerate_add_match_subsystem(enumerate, "amba");
+	udev_enumerate_add_match_subsystem(enumerate, "pci");
 	if (IS_ENABLED(CONFIG_TEST_LOOPBACK))
 		udev_enumerate_add_match_subsystem(enumerate, "block");
 	udev_enumerate_scan_devices(enumerate);
